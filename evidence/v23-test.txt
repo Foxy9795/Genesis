@@ -1,0 +1,31 @@
+
+> genesis-creation-engine@23.0.0 test
+> tsx --test tests/*.test.ts
+
+✔ starting farms use their actual tiles and crop coverage at four world scales (557.0434ms)
+✔ real farm yields respond to workers, water, winter and fully depleted soil (121.4723ms)
+✔ market buys and sells transfer exact quoted resources and gold (121.6014ms)
+✔ monthly multi-city treasury applies all revenue and expenses once (346.8369ms)
+✔ finite displayed brush prices match deductions and failed casts consume nothing (158.9854ms)
+✔ save reports failure if no persistence backend accepts the snapshot (245.5148ms)
+✔ 81 doctrine transitions plus 2,048 seeded flag and command transitions (576.1945ms)
+✔ 1,024 invalid commands are rejected transactionally (216.3779ms)
+✔ flag roster tracks deaths and transfers, and arrivals have stable distinct positions (188.4087ms)
+✔ eighteen mixed troops engage three scattered enemies and finish conquest (239.3344ms)
+✔ battle initiation uses both founding dates, rejects scarcity, and resolves inactivity (492.8056ms)
+✔ science victory prioritizes technologies symmetrically before surplus knowledge (133.5818ms)
+✔ funded research round-trips through a save and cannot refund twice (210.9509ms)
+✔ same fixed-step replay across seven FPS caps, a split stall, and save continuation (2443.5637ms)
+✔ forecast and saved snapshots leave live nested state alone (387.2047ms)
+✔ navigation and physical ground height across the supported world sizes (608.0453ms)
+✔ dead targets clear weapon wind-up and an in-flight arrow respects a truce (124.0626ms)
+✔ loading a V22 stale recovery order clears obsolete formation and retreat state (160.4534ms)
+✔ simultaneous meteor impacts reduce terrain and deposit minerals during the same step (123.8158ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6350.6261

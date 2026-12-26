@@ -1,0 +1,120 @@
+import assert from 'node:assert/strict';
+import {mkdir, writeFile} from 'node:fs/promises';
+import {chromium} from 'playwright';
+
+const output = process.env.GENESIS_EVIDENCE ?? 'test-results/story-campaign';
+await mkdir(output, {recursive: true});
+const browser = await chromium.launch({channel: 'chrome', args: ['--enable-unsafe-swiftshader']});
+let page;
+try {
+  page = await browser.newPage({viewport: {width: 1366, height: 900}});
+  page.setDefaultTimeout(60_000);
+  const errors = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  page.on('console', (message) => {if (message.type() === 'error') errors.push(message.text());});
+  const button = (name) => page.getByRole('button', {name, exact: true});
+  const read = () => page.evaluate(() => JSON.parse(window.render_game_to_text()));
+  const briefing = page.getByRole('dialog', {name: 'The River Crown'});
+  const ledger = page.getByRole('dialog', {name: 'Treasury & supplies'});
+  const capture = (name) => page.screenshot({path: `${output}/${name}.png`});
+  const prepareSupply = async () => {
+    await briefing.getByRole('button', {name: 'Treasury & supplies', exact: true}).click();
+    for (const town of ['Alderhold', 'Reedwatch']) {
+      await ledger.getByLabel('Settlement', {exact: true}).selectOption({label: town});
+      await ledger.getByRole('button', {name: 'Build farm', exact: true}).click();
+      await ledger.getByRole('status').filter({hasText: /Built Granary Farm/}).waitFor();
+      await ledger.getByRole('button', {name: 'Assign farmers', exact: true}).click();
+      await ledger.getByRole('status').filter({hasText: /Assigned/}).waitFor();
+    }
+    await ledger.getByLabel('Send from').selectOption({label: 'Alderhold'});
+    await ledger.getByLabel('Deliver to').selectOption({label: 'Reedwatch'});
+    await ledger.getByRole('button', {name: 'Open road', exact: true}).click();
+    await ledger.getByText(/Supply road opened/).waitFor();
+    await button('Close treasury').click();
+  };
+
+  await page.goto(process.env.GENESIS_URL ?? 'http://127.0.0.1:5181/');
+  await button('Play Story Campaign').click();
+  await briefing.getByRole('heading', {name: 'Chapter 1 · The Empty Granaries', exact: true}).waitFor();
+  assert.equal(await briefing.getByLabel('Locked', {exact: true}).count(), 9);
+  await capture('briefing');
+  await button('Begin Chapter 1').click();
+  await button('Campaign objectives').click();
+  await briefing.getByRole('button', {name: 'Treasury & supplies', exact: true}).click();
+  await ledger.getByRole('button', {name: 'Fix shortages', exact: true}).click();
+  await ledger.getByRole('status').filter({hasText: /cistern.*Spent/}).waitFor();
+  await button('Close treasury').click();
+  await button('Campaign objectives').click();
+  await briefing.getByText('Built', {exact: true}).waitFor();
+  await button('Resume mission').click();
+  await button('8x').click();
+  await page.getByRole('heading', {name: 'Chapter complete'}).waitFor();
+  assert.equal((await read()).campaign.chapter, 'first-harvest');
+  await capture('reward');
+  await page.getByRole('status').filter({hasText: 'Saving campaign checkpoint'}).waitFor({state: 'hidden'});
+
+  await page.reload();
+  await button('Play Story Campaign').click();
+  await button('Continue campaign').click();
+  await page.getByRole('heading', {name: 'Chapter complete'}).waitFor();
+  await button('Next chapter').click();
+  await briefing.getByRole('heading', {name: 'Chapter 2 · The Road to Reedwatch', exact: true}).waitFor();
+  const chapterTwo = await read();
+  assert.deepEqual(chapterTwo.campaign.rewards, ['supplies']);
+  assert.ok(chapterTwo.cities.find(({name}) => name === 'Alderhold').food >= 145);
+  const progress = page.getByRole('region', {name: 'Campaign progress'});
+  await button('Close campaign briefing').click();
+  await progress.getByRole('button', {name: 'Open Reedwatch food road', exact: true}).click();
+  await progress.getByText('At peace with the Crown', {exact: true}).waitFor();
+  await progress.getByRole('button', {name: 'Locate objective', exact: true}).click();
+  await page.waitForTimeout(1000);
+  assert.equal(await page.locator('.canvas-wrapper canvas').evaluate((canvas) => canvas.getContext('webgl2').getContextAttributes().alpha), false);
+  await capture('reedwatch-grain-road');
+  await button('8x').click();
+  await page.getByRole('heading', {name: 'Chapter complete'}).waitFor();
+  const grain = (await read()).campaign.deliveredFood;
+  assert.ok(grain >= 20);
+  await button('Next chapter').click();
+  await briefing.getByRole('heading', {name: 'Chapter 3 · Hold the Ford', exact: true}).waitFor();
+  await prepareSupply();
+  await progress.getByText('Crown attack in 2 months', {exact: true}).waitFor();
+  await progress.getByRole('button', {name: 'Hold Reedwatch', exact: true}).click();
+  const defense = await read();
+  assert.equal(defense.civilizations.find((civ) => civ.id === defense.playerId).order, 'hold');
+  await capture('defense');
+  await button('8x').click();
+  await page.waitForFunction(() => JSON.parse(window.render_game_to_text()).month >= 5);
+  await button('Campaign objectives').click();
+  await briefing.getByRole('button', {name: 'Recruit at Reedwatch', exact: true}).click();
+  await page.getByRole('heading', {name: 'Chapter complete'}).waitFor();
+  await page.getByRole('radio', {name: /Engineers/}).check();
+  await button('Next chapter').click();
+  await briefing.getByRole('heading', {name: 'Chapter 4 · The Crown at Gildenfast', exact: true}).waitFor();
+  await prepareSupply();
+  await progress.getByText('At war with the Crown', {exact: true}).waitFor();
+  await button('Campaign objectives').click();
+  await button('Bombard outer tower · 22 essence').click();
+  await button('Campaign objectives').click();
+  await button('Recruit at Reedwatch').click();
+  await progress.getByRole('button', {name: 'Attack Gildenfast', exact: true}).click();
+  const assault = await read();
+  assert.equal(assault.civilizations.find((civ) => civ.id === assault.playerId).order, 'rally');
+  await button('8x').click();
+  await page.getByRole('heading', {name: 'Chapter complete'}).waitFor();
+  const final = await read();
+  assert.equal(final.cities.find(({name}) => name === 'Gildenfast').owner, final.playerId);
+  assert.deepEqual(final.campaign.rewards, ['supplies', 'supplies', 'engineering']);
+  await capture('citadel-victory');
+  await button('Next chapter').click();
+  await briefing.getByRole('heading', {name: 'Chapter 5 · The River Breaks', exact: true}).waitFor();
+  assert.deepEqual(errors, []);
+  await writeFile(`${output}/report.json`, JSON.stringify({chapter: final.campaign.chapter, rewards: final.campaign.rewards,
+    grain, winner: final.playerId, commendations: final.campaign.commendations, errors}, null, 2));
+} catch (error) {
+  await page?.screenshot({path: `${output}/failure.png`, timeout: 5_000}).catch(() => {});
+  const state = await page?.evaluate(() => window.render_game_to_text?.()).catch(() => undefined);
+  await writeFile(`${output}/failure.json`, JSON.stringify({error: error.message, state: state ? JSON.parse(state) : null}, null, 2));
+  throw error;
+} finally {
+  await browser.close();
+}

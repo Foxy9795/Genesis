@@ -1,0 +1,83 @@
+{
+  "schema": [
+    {
+      "name": "fov",
+      "type": "number",
+      "label": "Field of View",
+      "default": 45,
+      "min": 30,
+      "max": 90,
+      "step": 5
+    },
+    {
+      "name": "sunIntensity",
+      "type": "number",
+      "label": "Solar Luminosity",
+      "default": 3.8,
+      "min": 2.0,
+      "max": 10,
+      "step": 0.1
+    },
+    {
+      "name": "ambientIntensity",
+      "type": "number",
+      "label": "Ambient Fill",
+      "default": 1.6,
+      "min": 1.5,
+      "max": 5,
+      "step": 0.1
+    },
+    {
+      "name": "enablePostProcessing",
+      "type": "boolean",
+      "label": "Atmospheric Bloom",
+      "default": true
+    },
+    {
+      "name": "mutationRate",
+      "type": "number",
+      "label": "Genetic Mutation Rate",
+      "default": 0.14,
+      "min": 0.02,
+      "max": 0.5,
+      "step": 0.02
+    },
+    {
+      "name": "climateSensitivity",
+      "type": "number",
+      "label": "Climate Sensitivity",
+      "default": 1.0,
+      "min": 0.3,
+      "max": 2.0,
+      "step": 0.1
+    },
+    {
+      "name": "defaultMusicVolume",
+      "type": "number",
+      "label": "Default Music Volume",
+      "default": 0.35,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "name": "defaultSfxVolume",
+      "type": "number",
+      "label": "Default SFX Volume",
+      "default": 0.6,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    }
+  ],
+  "values": {
+    "fov": 45,
+    "sunIntensity": 3.8,
+    "ambientIntensity": 1.6,
+    "enablePostProcessing": true,
+    "mutationRate": 0.14,
+    "climateSensitivity": 1.0,
+    "defaultMusicVolume": 0.35,
+    "defaultSfxVolume": 0.6
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "preset": "High",
+  "renderer": {
+    "gpu": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "buffer": [
+      2049,
+      1350
+    ]
+  },
+  "results": {
+    "settlement": {
+      "samples": 139,
+      "captureMs": 5005.0999999940395,
+      "meanFps": 27.500791389647848,
+      "p95Ms": 70.8999999910593
+    },
+    "landscape": {
+      "samples": 128,
+      "captureMs": 5000.100000008941,
+      "meanFps": 25.54176477635558,
+      "p95Ms": 64.8999999910593
+    },
+    "coastline": {
+      "samples": 164,
+      "captureMs": 5000.5,
+      "meanFps": 32.78819624936977,
+      "p95Ms": 49.80000001192093
+    }
+  },
+  "errors": []
+}

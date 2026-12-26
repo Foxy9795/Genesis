@@ -1,0 +1,27 @@
+{
+  "observations": [
+    "Performance graphics preset and 120 FPS target are selectable",
+    "Competitive capital auto-placement and immediate battle rejection",
+    "Recover to Aggressive, Rally placement and removal, Hold placement and cancellation",
+    "Codex pauses simulation and preserves full canvas",
+    "Quick Save and checkpoint panel",
+    "Accurate three-month What If forecast preserves the live state"
+  ],
+  "errors": [],
+  "rendering": {
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "viewport": [
+      1366,
+      900
+    ],
+    "preset": "Performance",
+    "samples": 7,
+    "meanFps": 0.9068062284644024,
+    "meanMs": 1102.7714285701513,
+    "medianMs": 1111.3999999910593,
+    "p95Ms": 1161.7000000029802,
+    "p99Ms": 1161.7000000029802,
+    "maxMs": 1161.7000000029802,
+    "jsHeapBytes": 92012367
+  }
+}

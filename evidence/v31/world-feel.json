@@ -1,0 +1,28 @@
+{
+  "earlyStart": {
+    "terrain": "Pangaea",
+    "phase": "active",
+    "race": "elf"
+  },
+  "timeout": {
+    "terrain": "Continents",
+    "phase": "active"
+  },
+  "camera": {
+    "before": [
+      0,
+      0,
+      237.3784819097303,
+      0,
+      0.72
+    ],
+    "after": [
+      30.934898345761184,
+      -11.292119380885396,
+      237.3784819097303,
+      0,
+      0.72
+    ]
+  },
+  "errors": []
+}

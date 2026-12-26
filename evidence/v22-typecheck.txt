@@ -1,0 +1,10 @@
+
+> genesis-creation-engine@23.0.0 typecheck
+> tsc --noEmit -p tsconfig.local.json
+
+Game.tsx(1152,13): error TS2322: Type '(defaultProps: Record<string, unknown>) => THREE.WebGLRenderer | Promise<never>' is not assignable to type 'GLProps'.
+  Type '(defaultProps: Record<string, unknown>) => THREE.WebGLRenderer | Promise<never>' is not assignable to type '(canvas: Canvas) => Renderer'.
+    Types of parameters 'defaultProps' and 'canvas' are incompatible.
+      Type 'Canvas' is not assignable to type 'Record<string, unknown>'.
+        Type 'HTMLCanvasElement' is not assignable to type 'Record<string, unknown>'.
+          Index signature for type 'string' is missing in type 'HTMLCanvasElement'.

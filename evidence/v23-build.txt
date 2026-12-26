@@ -1,0 +1,19 @@
+
+> genesis-creation-engine@23.0.0 build
+> vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 2255 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                              0.50 kB │ gzip:   0.33 kB
+dist/assets/index-RiKexfWy.css              29.61 kB │ gzip:   5.92 kB
+dist/assets/playground-fake-HLvlT3ZB.js     14.12 kB │ gzip:   5.02 kB
+dist/assets/index-zMj9I7SI.js            1,514.44 kB │ gzip: 426.60 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 8.62s

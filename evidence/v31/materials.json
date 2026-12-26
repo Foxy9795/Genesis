@@ -1,0 +1,83 @@
+{
+  "results": {
+    "grassland": {
+      "wx": -535.2738075176454,
+      "wz": -282.80435772850035,
+      "biome": "Grassland Plains",
+      "elev": 1.25,
+      "fertilityPct": 66,
+      "moisturePct": 42,
+      "orePct": 83,
+      "starIronPct": 0,
+      "cityLabel": "Oakhvale (Guardian Realm (You))",
+      "unitsInBrush": 6,
+      "buildingsInBrush": 3
+    },
+    "gravel": {
+      "wx": -535.3010231800334,
+      "wz": -282.83192348836354,
+      "biome": "Rocky Ground",
+      "elev": 1.25,
+      "fertilityPct": 24,
+      "moisturePct": 27,
+      "orePct": 83,
+      "starIronPct": 0,
+      "cityLabel": "Oakhvale (Guardian Realm (You))",
+      "unitsInBrush": 11,
+      "buildingsInBrush": 6
+    },
+    "forest": {
+      "wx": -535.3120854322849,
+      "wz": -282.8489472366225,
+      "biome": "Woodland Forest",
+      "elev": 1.25,
+      "fertilityPct": 78,
+      "moisturePct": 72,
+      "orePct": 83,
+      "starIronPct": 0,
+      "cityLabel": "Oakhvale (Guardian Realm (You))",
+      "unitsInBrush": 11,
+      "buildingsInBrush": 6
+    },
+    "meadow": {
+      "wx": -535.3120859332787,
+      "wz": -282.8489491090386,
+      "biome": "Grassland Plains",
+      "elev": 1.25,
+      "fertilityPct": 93,
+      "moisturePct": 72,
+      "orePct": 83,
+      "starIronPct": 0,
+      "cityLabel": "Oakhvale (Guardian Realm (You))",
+      "unitsInBrush": 11,
+      "buildingsInBrush": 6
+    },
+    "sand": {
+      "wx": -535.3120859340356,
+      "wz": -282.84894911186973,
+      "biome": "Sandy Shore",
+      "elev": 1.25,
+      "fertilityPct": 25,
+      "moisturePct": 32,
+      "orePct": 83,
+      "starIronPct": 0,
+      "cityLabel": "Oakhvale (Guardian Realm (You))",
+      "unitsInBrush": 11,
+      "buildingsInBrush": 6
+    },
+    "raised": {
+      "wx": -535.3120859340729,
+      "wz": -282.8489491120094,
+      "biome": "Grassland Plains",
+      "elev": 2.251361895986159,
+      "fertilityPct": 75,
+      "moisturePct": 48,
+      "orePct": 83,
+      "starIronPct": 0,
+      "cityLabel": "Oakhvale (Guardian Realm (You))",
+      "unitsInBrush": 11,
+      "buildingsInBrush": 6
+    }
+  },
+  "errors": []
+}

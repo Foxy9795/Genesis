@@ -1,0 +1,11 @@
+{
+  "duringFire": [
+    "Extinguishing Wildfire",
+    "Protecting Zughold from wildfire."
+  ],
+  "afterFire": [
+    "Racing for Technology",
+    "Staffing academies and researching toward seven technologies."
+  ],
+  "errors": []
+}

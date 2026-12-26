@@ -1,0 +1,31 @@
+{
+  "preset": "Hyperrealistic",
+  "renderer": {
+    "gpu": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "buffer": [
+      2049,
+      1350
+    ]
+  },
+  "results": {
+    "settlement": {
+      "samples": 190,
+      "captureMs": 5002.0999999940395,
+      "meanFps": 37.785379046968174,
+      "p95Ms": 31
+    },
+    "landscape": {
+      "samples": 165,
+      "captureMs": 5003.9000000059605,
+      "meanFps": 33.03237172423068,
+      "p95Ms": 34.29999999701977
+    },
+    "coastline": {
+      "samples": 118,
+      "captureMs": 5006.79999999702,
+      "meanFps": 23.474178403769784,
+      "p95Ms": 48.29999999701977
+    }
+  },
+  "errors": []
+}

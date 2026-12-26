@@ -1,0 +1,22 @@
+{
+  "shipment": {
+    "id": "route-174",
+    "kingdomId": "king-125",
+    "from": "city-126",
+    "to": "city-165",
+    "cargo": "water",
+    "path": [
+      {
+        "x": -546.25,
+        "z": -299.24999999999994
+      },
+      {
+        "x": -441.25,
+        "z": -299.24999999999994
+      }
+    ],
+    "status": "delivered",
+    "delivered": 1
+  },
+  "errors": []
+}

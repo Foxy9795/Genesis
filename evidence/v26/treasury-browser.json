@@ -1,0 +1,8 @@
+{
+  "checks": [
+    "Treasury and market identify the correct player and city, pause time and rendering, and gate orders on a Market",
+    "A Conquest Market costs 70 gold, food stock and treasury match each five-unit quote, and the round trip loses gold",
+    "Treasury fits a 412px screen and Escape closes it"
+  ],
+  "errors": []
+}

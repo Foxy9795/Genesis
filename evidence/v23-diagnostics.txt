@@ -1,0 +1,13 @@
+
+> genesis-creation-engine@23.0.0 diagnostics
+> tsx scripts/diagnostics.ts
+
+{
+  "passed": true,
+  "totalChecks": 37,
+  "passedCount": 37,
+  "failures": [],
+  "summary": [
+    "Executed 37 Version 22 military, command, research, terrain & integrity checks (37/37 passed)."
+  ]
+}

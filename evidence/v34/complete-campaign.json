@@ -1,0 +1,11 @@
+{
+  "origin": "https://campaign.genesis.local",
+  "assetOrigins": [],
+  "errors": [],
+  "checks": [
+    "Enter simulation",
+    "Atlas supplies and pin",
+    "Cloned forecast",
+    "IndexedDB save and reload restores landmark"
+  ]
+}

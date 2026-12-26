@@ -1,0 +1,3 @@
+
+> genesis-creation-engine@23.0.0 typecheck
+> tsc --noEmit -p tsconfig.local.json

@@ -1,0 +1,48 @@
+{
+  "activeSiege": {
+    "attackerId": "king-145",
+    "progress": 50,
+    "attackers": 4,
+    "defenders": 0,
+    "blockaded": true
+  },
+  "roadDuring": {
+    "id": "route-172",
+    "kingdomId": "king-125",
+    "from": "city-126",
+    "to": "city-165",
+    "cargo": "food",
+    "path": [
+      {
+        "x": -546.25,
+        "z": -299.24999999999994
+      },
+      {
+        "x": -441.25,
+        "z": -299.24999999999994
+      }
+    ],
+    "status": "blockaded",
+    "delivered": 0
+  },
+  "roadAfter": {
+    "id": "route-172",
+    "kingdomId": "king-125",
+    "from": "city-126",
+    "to": "city-165",
+    "cargo": "food",
+    "path": [
+      {
+        "x": -546.25,
+        "z": -299.24999999999994
+      },
+      {
+        "x": -441.25,
+        "z": -299.24999999999994
+      }
+    ],
+    "status": "delivered",
+    "delivered": 9
+  },
+  "errors": []
+}

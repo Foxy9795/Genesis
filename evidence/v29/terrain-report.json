@@ -1,0 +1,70 @@
+{
+  "results": {
+    "grassland": {
+      "wx": -535.4431340561816,
+      "wz": -283.33918695943476,
+      "biome": "Grassland Plains",
+      "elev": 1.25,
+      "fertilityPct": 66,
+      "moisturePct": 42,
+      "orePct": 83,
+      "starIronPct": 0,
+      "cityLabel": "Oakhvale (Guardian Realm (You))",
+      "unitsInBrush": 11,
+      "buildingsInBrush": 6
+    },
+    "gravel": {
+      "wx": -535.4431487362642,
+      "wz": -283.33919571133873,
+      "biome": "Rocky Ground",
+      "elev": 1.25,
+      "fertilityPct": 24,
+      "moisturePct": 27,
+      "orePct": 83,
+      "starIronPct": 0,
+      "cityLabel": "Oakhvale (Guardian Realm (You))",
+      "unitsInBrush": 11,
+      "buildingsInBrush": 6
+    },
+    "forest": {
+      "wx": -535.4431576756325,
+      "wz": -283.33920104077015,
+      "biome": "Woodland Forest",
+      "elev": 1.25,
+      "fertilityPct": 78,
+      "moisturePct": 72,
+      "orePct": 83,
+      "starIronPct": 0,
+      "cityLabel": "Oakhvale (Guardian Realm (You))",
+      "unitsInBrush": 11,
+      "buildingsInBrush": 6
+    },
+    "meadow": {
+      "wx": -535.4431576764327,
+      "wz": -283.3392010412472,
+      "biome": "Grassland Plains",
+      "elev": 1.25,
+      "fertilityPct": 93,
+      "moisturePct": 72,
+      "orePct": 83,
+      "starIronPct": 0,
+      "cityLabel": "Oakhvale (Guardian Realm (You))",
+      "unitsInBrush": 11,
+      "buildingsInBrush": 6
+    },
+    "raised": {
+      "wx": -535.4431576764329,
+      "wz": -283.3392010412472,
+      "biome": "Grassland Plains",
+      "elev": 2.238058612959414,
+      "fertilityPct": 93,
+      "moisturePct": 72,
+      "orePct": 83,
+      "starIronPct": 0,
+      "cityLabel": "Oakhvale (Guardian Realm (You))",
+      "unitsInBrush": 11,
+      "buildingsInBrush": 6
+    }
+  },
+  "errors": []
+}

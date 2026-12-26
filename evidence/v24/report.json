@@ -1,0 +1,14 @@
+{
+  "checks": [
+    "Keyboard selection, map layers, pause and pin creation",
+    "Atlas coordinates preselect the forecast target and fly-to closes the atlas",
+    "Saved pin survives checkpoint reload and can be removed"
+  ],
+  "graphics": {
+    "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "frames": 185,
+    "meanFps": 52.20679534945005,
+    "p95Ms": 36.8999999910593
+  },
+  "errors": []
+}

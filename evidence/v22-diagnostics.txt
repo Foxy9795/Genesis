@@ -1,0 +1,15 @@
+
+> genesis-creation-engine@23.0.0 diagnostics
+> tsx scripts/diagnostics.ts
+
+{
+  "passed": false,
+  "totalChecks": 37,
+  "passedCount": 36,
+  "failures": [
+    "R34_RivalRaceDiversityNoSingleDominance: {\"human\":0,\"elf\":0,\"dwarf\":24,\"orc\":0}"
+  ],
+  "summary": [
+    "Executed 37 Version 22 military, command, research, terrain & integrity checks (36/37 passed)."
+  ]
+}

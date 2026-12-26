@@ -1,0 +1,48 @@
+{
+  "name": "genesis-creation-engine",
+  "version": "2.0.6",
+  "private": true,
+  "engines": {
+    "node": "^22.12.0 || >=24"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "typecheck": "tsc --noEmit -p tsconfig.local.json",
+    "diagnostics": "tsx scripts/diagnostics.ts",
+    "bench": "tsx scripts/benchmark.ts",
+    "test": "tsx --test tests/*.test.ts",
+    "test:browser": "node tests/browser.mjs",
+    "test:atlas": "node tests/atlas-browser.mjs",
+    "test:treasury": "node tests/treasury-browser.mjs",
+    "test:graphics": "node tests/graphics-browser.mjs",
+    "test:supply": "node tests/supply-browser.mjs",
+    "test:flood": "node tests/flooding-browser.mjs",
+    "test:settlement": "node tests/settlement-recovery-browser.mjs",
+    "test:terrain": "node tests/terrain-browser.mjs",
+    "test:rival": "node tests/rival-browser.mjs",
+    "test:strategy": "node tests/strategy-browser.mjs",
+    "test:world-feel": "node tests/world-feel-browser.mjs"
+  },
+  "dependencies": {
+    "@react-three/drei": "9.122.0",
+    "@react-three/fiber": "8.18.0",
+    "@react-three/postprocessing": "2.19.1",
+    "lucide-react": "0.468.0",
+    "postprocessing": "6.36.7",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.18",
+    "@types/react-dom": "18.3.5",
+    "@types/three": "0.170.0",
+    "playwright": "^1.58.2",
+    "tailwindcss": "3.4.19",
+    "tsx": "^4.21.0",
+    "typescript": "5.9.3",
+    "vite": "^7.3.1"
+  }
+}

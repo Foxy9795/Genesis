@@ -1,0 +1,6 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {"types": ["vite/client"]},
+  "include": ["*.ts", "*.tsx", "components", "sim", "utils"],
+  "exclude": ["node_modules", "dist", "agent_injected.d.ts"]
+}

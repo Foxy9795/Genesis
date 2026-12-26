@@ -1,0 +1,27 @@
+{
+  "observations": [
+    "Performance graphics preset and 120 FPS target are selectable",
+    "Competitive capital auto-placement and immediate battle rejection",
+    "Recover to Aggressive, Rally placement and removal, Hold placement and cancellation",
+    "Codex pauses simulation and preserves full canvas",
+    "Quick Save and checkpoint panel",
+    "Accurate three-month What If forecast preserves the live state"
+  ],
+  "errors": [],
+  "rendering": {
+    "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "viewport": [
+      1366,
+      900
+    ],
+    "preset": "Performance",
+    "samples": 300,
+    "meanFps": 64.2838776035381,
+    "meanMs": 15.555999999990066,
+    "medianMs": 14.200000002980232,
+    "p95Ms": 24.100000008940697,
+    "p99Ms": 32.20000000298023,
+    "maxMs": 51.099999994039536,
+    "jsHeapBytes": 156604748
+  }
+}

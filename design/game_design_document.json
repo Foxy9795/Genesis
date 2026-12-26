@@ -1,0 +1,109 @@
+{
+  "title": "Genesis Creation Engine",
+  "language": [
+    "en"
+  ],
+  "hook": "Shape living worlds across eternity",
+  "game_overview": "Sculpt living 3D worlds, paint biomes, spawn Humans, Elves, Dwarves, and Orcs, and unleash dragons, tornadoes, meteors, and wars in an autonomous 3D god sandbox.",
+  "artstyle": "photorealistic",
+  "genre": "action_adventure",
+  "winning_condition": "In Conquest vs Rival God, achieve victory via conquest, territorial control (48%), economic dominance (1,600 Gold), or technological mastery (7 Technologies), or build freely in Sandbox mode.",
+  "losing_condition": "Your Dominion collapses if all settlements and fighting forces perish (or mutual destruction ends in a draw). Saved timeline branches can always be restored.",
+  "player_mode": "single_player",
+  "supported_orientations": [
+    "landscape",
+    "any"
+  ],
+  "input_methods": [
+    "touch",
+    "mouse",
+    "keyboard"
+  ],
+  "score_options": {
+    "score_type": "points",
+    "score_order": "higher_is_better"
+  },
+  "low_end_device_support": false,
+  "mobile_playable": true,
+  "content_descriptors": [],
+  "controls": [
+    {
+      "input": "Left-Click / Drag (or Tap / Drag)",
+      "action": "Apply the active God Power brush (terrain, biomes, races, creatures, disasters) directly onto the 3D terrain, or inspect any unit, animal, or kingdom."
+    },
+    {
+      "input": "Right-Click Drag / WASD / Arrow Keys",
+      "action": "Orbit and pan smoothly across the 3D world; Q/E rotates camera angle."
+    },
+    {
+      "input": "Scroll Wheel / Pinch Gesture",
+      "action": "Zoom seamlessly from full-world satellite view down to ground-level village, forest, and battle inspection."
+    },
+    {
+      "input": "Space / 1-5 Keys",
+      "action": "Space pauses or resumes simulation time; number keys adjust simulation speed."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Design Pillars",
+      "content": "1. Configurable 3D Worlds (1520m–3800m): Procedural continents, archipelagos, mountain ranges, rivers, bathymetric oceans, and natural organic forests with live World Atlas overlays. 2. Independent Civilization Intelligence: Every kingdom runs its own hierarchical predictive AI brain that forecasts resource runways, evaluates action feasibility, persists multi-stage plans, learns from failures, trades, researches, and adapts. 3. Isolated What-If Simulation & Fair Competition: Deep-cloned zero-mutation What-If experiments alongside symmetrical God-vs-God battles, 20Hz integer-tick combat, and unified world-scaled brush/quantity pricing.",
+      "summary": "Configurable 3D worlds with independent feasible predictive AI, isolated What-If forecasting, and fair competition."
+    },
+    {
+      "title": "Core Loop",
+      "content": "Generate a 2280m world or enter Conquest Preparation where both Gods hold half the map. Place your Capital, build Farms, Granaries, Mines, Workshops, Markets, Barracks, Watchtowers, Academies, and Sanctuaries, issue strategic commands, trade resources, research technologies, and clash with coordinated squads, formations, and immortal Dragons while the Rival God adapts and counter-plays.",
+      "summary": "Prepare symmetrical realms, command 20Hz tactical battles, and outthink an autonomous Rival God."
+    },
+    {
+      "title": "Core Mechanics",
+      "content": "1. Deterministic Integer Clocks: 50ms fixed-step tactical combat, building siege, motion, and environmental damage paired with ~5s monthly civilization progression. 2. World vs Nature Tooling: Distinct elevation sculpting (Raise, Lower, Flatten, Mountain, Ocean) vs ecological tools (Quantity-scaled Plant Tree vs Size/Density-scaled Create Forest), unified by strict validation & world-scaled S–XXL brush radii. 3. Progressive Research Queues & Honest Persistence: Non-overwriting research queues with pause/resume, crop-coupled farming, strict save schema validation, and durable IndexedDB checkpoints.",
+      "summary": "Deterministic 50ms combat/motion clock, validated world-scaled brushes, research queues, and durable checkpoints."
+    },
+    {
+      "title": "3D Camera & Movement Alignment",
+      "content": "3D Coordinate System: Standard Three.js right-handed space (+Y Up, +X Right, -Z Forward). Camera Perspective: Multi-mode camera supporting Cosmic Star-System orbit, Planetary spherical orbit with smooth damping (FOV 45), and Surface Free-Flight / First-Person mode aligned to local surface tangent frames where W/S move along local -Z/+Z forward/back, A/D strafe along -X/+X, Space/Ctrl ascend/descend along local normal (+Y), and mouse/touch steers yaw and clamped pitch. Asset Orientation: All procedural creatures, trees, settlements, and rockets align cleanly to the local planetary surface normal with feet/foundations seated flush at ground elevation.",
+      "summary": "Multiscale orbital, cosmic, free-flight, and ground-level exploration cameras."
+    },
+    {
+      "title": "3D Scene & Environment Structure",
+      "content": "3D Scene Separation: High-intensity physically based directional solar lighting (sunIntensity >= 3.0) paired with calibrated hemisphere and ambient fill (ambientIntensity >= 1.5) illuminates spherical planets, orbital moons, and starfields without pitch-black unlit faces. Atmospheric Shader & Clouds: Custom GLSL Rayleigh/Mie horizon scattering shell, terminator sunrise/sunset glow, dynamic layered cloud sphere, and PBR vertex-colored/shader-blended bathymetric oceans with Fresnel specular reflections and coastal shallows. Surface Terrain & Settlements: Regional high-detail terrain surface patching with procedural trees, animated wildlife, and era-evolving settlement architecture. UI & HUD Overlay Integration: Sleek cosmic-black/gold/emerald glassmorphic HUD bars docked safely to screen edges without obstructing the central 3D planet.",
+      "summary": "Photorealistic orbital illumination, Rayleigh/Mie atmosphere, PBR terrain, and space vistas."
+    },
+    {
+      "title": "Characters & Enemies",
+      "content": "Organisms are driven by explicit physiological needs (hunger, thirst, energy, reproduction, threat avoidance). Herbivores graze vegetation biomes, predators stalk herbivores based on speed/perception/size trade-offs, and intelligent species form citizens with names, occupations, and lifespans. Visual creature morphology scales body proportions, horns, tails, fins, and coloration directly from their inherited genome.",
+      "summary": "Procedurally evolved wildlife species, herbivores, predators, and intelligent citizens."
+    },
+    {
+      "title": "Fairness Tools",
+      "content": "Players can toggle 3D planetary overlays (Natural, Biomes, Temperature, Rainfall, Elevation, Vegetation, Population, Political Territory, Tech Level) directly onto the globe with clear legends. Brush rings preview exact affected radius before applying God Powers, major destructive powers prompt confirmation, and the Genesis Encyclopedia and Event Chronicle explain cause-and-effect history.",
+      "summary": "Analytical 3D world overlays, brush previews, Encyclopedia, and undo/save branches."
+    },
+    {
+      "title": "Juice & Game Feel",
+      "content": "Anticipation Juice: Hovering god-power brushes projects a glowing geodesic reticle ring aligned to terrain curvature; camera smoothly eases FOV during orbital-to-surface descents. State Change Juice: Planetary textures, cloud cover, snowlines, and nighttime city lights update dynamically as climate and civilizations evolve. Impact Juice: Meteor strikes and volcanic eruptions trigger shockwave rings, terrain cratering, camera shake, debris bursts, and layered procedural Web Audio synthesis.",
+      "summary": "Tactile planetary feedback, orbital transitions, and procedural audio."
+    },
+    {
+      "title": "Social Mechanics & Audience",
+      "content": "Designed for players who love deep planetary creation, emergent storytelling, and autonomous life simulations, with global score milestones tracked via the Playground SDK.",
+      "summary": "Single-player sandbox for worldbuilders, evolution enthusiasts, and strategy fans."
+    },
+    {
+      "title": "Accessibility",
+      "content": "Includes 5 real graphics presets (Performance, Balanced, High, Ultra, Hyperrealistic) adjusting mesh subdivision, cloud density, shadows, pixel ratio, and post-processing; adjustable mouse sensitivity; inverted Y-axis toggle; reduced-motion option; independent audio volume sliders; and colorblind-safe overlay legends.",
+      "summary": "Colorblind-friendly data modes, adjustable camera sensitivity, and scalable graphics."
+    },
+    {
+      "title": "Structural Integrity",
+      "content": "Begins with a skippable cinematic planetary formation sequence leading into the main menu (Explore Eden, Create Planet, Create Universe, Continue World, Encyclopedia, Genesis Lab, Challenges, Settings). Full world state (cells, species, genomes, lineages, civilizations, settlements, diplomacy, history) serializes cleanly to versioned storage slots and supports branching timelines.",
+      "summary": "Cinematic genesis intro, Eden showcase, custom planet creator, and persistent saves."
+    },
+    {
+      "title": "Virtual Touch Controls Implementation",
+      "content": "Conditionally render absolutely positioned virtual D-Pad and Action/Ascend/Descend/Brush buttons ONLY when useIsMobile() returns true. Wire onPointerLeave and onPointerCancel alongside onPointerDown and onPointerUp to prevent stuck inputs. Apply touch-none directly to virtual button elements and apply pointer-events-auto strictly on individual buttons (never on full-width overlay containers) so orbital drag and globe tap-raycasting remain unobstructed.",
+      "summary": "Conditional mobile touch D-pad and action buttons for surface exploration and sculpting."
+    }
+  ]
+}

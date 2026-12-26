@@ -1,0 +1,39 @@
+{
+  "results": [
+    {
+      "preset": "High",
+      "seed": 54999,
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "viewport": [
+        1366,
+        900
+      ],
+      "samples": 300,
+      "meanFps": 59.25223677200789,
+      "meanMs": 16.876999999980132,
+      "medianMs": 17.80000001192093,
+      "p95Ms": 27.899999991059303,
+      "p99Ms": 34.599999994039536,
+      "maxMs": 36.79999999701977,
+      "jsHeapBytes": 58343880
+    },
+    {
+      "preset": "Performance",
+      "seed": 54999,
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "viewport": [
+        1366,
+        900
+      ],
+      "samples": 300,
+      "meanFps": 60.076898430062094,
+      "meanMs": 16.645333333313467,
+      "medianMs": 19.600000008940697,
+      "p95Ms": 20.900000005960464,
+      "p99Ms": 21.700000002980232,
+      "maxMs": 36.20000000298023,
+      "jsHeapBytes": 48634808
+    }
+  ],
+  "errors": []
+}

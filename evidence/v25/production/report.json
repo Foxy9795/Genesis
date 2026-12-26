@@ -1,0 +1,8 @@
+{
+  "checks": [
+    "Production Sandbox starts and locates home",
+    "Treasury opens Market and explains why trading is unavailable",
+    "Selecting an atlas settlement keeps travel and forecast actions available"
+  ],
+  "errors": []
+}

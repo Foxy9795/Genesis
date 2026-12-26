@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.genesis-hud {
+  background: #10171d;
+  border-color: #33434b;
+}
+
+.genesis-hud-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  grid-template-areas: "identity reserves window";
+  align-items: center;
+  gap: .5rem;
+}
+
+.genesis-hud-identity,
+.genesis-hud-window,
+.genesis-hud-realm,
+.genesis-hud-actions,
+.genesis-hud-tools {
+  display: flex;
+  align-items: center;
+  gap: .375rem;
+}
+
+.genesis-hud-identity { grid-area: identity; flex-wrap: wrap; }
+.genesis-hud-reserves { grid-area: reserves; min-width: 0; }
+.genesis-hud-window { grid-area: window; justify-self: end; }
+.genesis-hud-title { color: #f1cb83; font-size: .875rem; font-weight: 800; }
+
+.genesis-hud-realm {
+  flex-wrap: wrap;
+  column-gap: .75rem;
+  font-size: .6875rem;
+}
+
+.genesis-hud-actions {
+  flex-wrap: wrap;
+  padding-top: .25rem;
+  border-top: 1px solid #2a3940;
+}
+
+.genesis-hud-tools { flex-wrap: wrap; }
+.genesis-hud-more,
+.genesis-hud-order-toggle { display: none; }
+.genesis-hud-menu { margin-inline-start: auto; }
+.genesis-hud-actions button { min-height: 1.875rem; }
+.genesis-hud :is(button, select):focus-visible {
+  outline: 2px solid #f1cb83;
+  outline-offset: 1px;
+}
+
+@media (max-width: 1050px) {
+  .genesis-hud-more {
+    display: inline-flex;
+    align-items: center;
+    font-size: .6875rem;
+    font-weight: 700;
+  }
+
+  .genesis-hud-tools {
+    order: 1;
+    width: 100%;
+    padding-top: .25rem;
+    border-top: 1px solid #2a3940;
+  }
+
+  .genesis-hud-tools[data-open="false"] { display: none; }
+}
+
+@media (max-width: 860px) {
+  .genesis-hud-top {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "identity window" "reserves reserves";
+  }
+
+  .genesis-hud-window button { min-width: 2rem; }
+  .genesis-hud-realm select { max-width: 12rem; }
+}
+
+@media (max-width: 639px) {
+  .genesis-hud-order-toggle {
+    display: inline-flex;
+    align-items: center;
+    font-size: .6875rem;
+    font-weight: 700;
+  }
+  .genesis-hud-orders[data-open="false"] { display: none; }
+}
